@@ -1,0 +1,14 @@
+[project]
+name = "wx2md"
+version = "0.1.0"
+description = "微信公众号文章抓包数据转 Markdown 工具，适配 Obsidian"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "beautifulsoup4",
+    "httpx",
+]
+
+[project.scripts]
+wx2md = "wx2md:main"

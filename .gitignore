@@ -1,0 +1,24 @@
+# 抓包原始数据（含 cookies 等个人信息）
+data/
+
+# 转换输出
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
